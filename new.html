@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="darkreader-lock">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'self'; img-src 'self'">
+<title>거래명세서 받기 — 스파클 견적서</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+body{margin:0;background:#0c0d11;color:#f2eee6;font-family:system-ui,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:460px;margin:0 auto;padding:32px 20px 60px}
+h1{font-size:22px;color:#e7c989;margin:0 0 16px}
+.card{background:#15161d;border:1px solid rgba(231,201,137,.24);border-radius:12px;padding:16px;margin-bottom:16px}
+.muted{color:#a49e94;font-size:14px}
+ul{list-style:none;margin:10px 0 0;padding:0}
+li{display:flex;justify-content:space-between;gap:12px;border-top:1px solid rgba(255,255,255,.08);padding:7px 0;font-size:14.5px}
+li span:last-child{white-space:nowrap}
+.btn{display:block;text-align:center;background:#e7c989;color:#15161d;font-weight:800;border-radius:12px;padding:15px;text-decoration:none;font-size:16px}
+a.home{color:#e7c989}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1>PC 달력에서 보낸 거래명세서</h1>
+<div id="ok" hidden>
+  <div class="card">
+    <b id="client"></b>
+    <div class="muted" id="sum"></div>
+    <ul id="rows"></ul>
+  </div>
+  <a class="btn" id="open" href="#">스파클 견적서에서 열기</a>
+  <p class="muted">눌러도 아무 일이 없으면 이 휴대폰에 <b>스파클 견적서</b> 앱이 없는 거예요. 지금은 안드로이드만 됩니다. <a class="home" href="./">앱 안내 보기</a></p>
+  <p class="muted">내용은 주소의 '#' 뒤에만 담겨 있어서 이 홈페이지 서버로 전송되거나 저장되지 않아요.</p>
+</div>
+<div id="bad" hidden>
+  <div class="card">받은 내용이 없어요. PC 스파클달력의 <b>가계부 → 휴대폰 견적서로 보내기</b>에서 QR 을 다시 찍어 주세요.</div>
+  <p><a class="home" href="./">스파클 견적서 안내</a></p>
+</div>
+</main>
+<script src="new.js"></script>
+</body>
+</html>
